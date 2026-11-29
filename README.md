@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Bhuvanesh Vaddi 👋
 
-<!--
-**bhuvaneshvaddi-tech/bhuvaneshvaddi-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MBA Business Data Analytics Student | Aspiring Business Analyst
 
-Here are some ideas to get you started:
+I'm interested in transforming data into meaningful business insights and solving real-world business problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education
+- MBA – Business Data Analytics
+- B.Com – Computer Applications
+
+## 🛠️ Skills
+- Microsoft Excel
+- SQL
+- Data Analysis
+- Pivot Tables
+- Data Cleaning
+- Dashboard Development
+
+## 📚 Currently Learning
+- SQL for Data Analytics
+- Power BI
+- Python for Data Analysis
+
+## 🎯 Career Interests
+- Business Analyst
+- Data Analyst
+- Business Intelligence Analyst
+
+## 📂 Projects
+My practical analytics projects will be added here as I complete them.
+
+## 🤝 Let's Connect
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/bhuvaneshvaddi)
+
+
